@@ -1,0 +1,88 @@
+{
+  "target_roles": [
+    "Backend Engineer",
+    "Backend Developer",
+    "Python Developer",
+    "Python Engineer",
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "ML Engineer",
+    "Generative AI Engineer",
+    "LLM Engineer",
+    "Android Developer",
+    "Android Engineer",
+    "Software Engineer",
+    "Associate Software Engineer",
+    "Graduate Engineer Trainee"
+  ],
+  "locations": [
+    "Bangalore",
+    "Hyderabad",
+    "Pune",
+    "Gurgaon",
+    "Noida",
+    "Chennai",
+    "Mumbai",
+    "Remote"
+  ],
+  "job_type": [
+    "Full Time",
+    "Internship",
+    "Trainee",
+    "Entry Level"
+  ],
+  "work_mode": [
+    "Remote",
+    "Hybrid",
+    "Onsite"
+  ],
+  "min_salary_lpa": 6,
+  "max_salary_lpa": 18,
+  "notice_period": "Immediate",
+  "keywords_avoid": [
+    "10+ years",
+    "Senior Manager",
+    "Director",
+    "Sales",
+    "Field Marketing",
+    "BPO",
+    "Non Technical",
+    "Senior Architect"
+  ],
+  "experience_years": 0,
+  "candidate_level": "Fresher",
+  "open_to_relocation": true,
+  "keywords_must_have": [
+    "Python",
+    "SQL",
+    "C++",
+    "FastAPI",
+    "PydanticV2",
+    "SQLAlchemy2.0",
+    "Alembic",
+    "RESTAPI",
+    "JWT",
+    "OAuth2.0",
+    "PostgreSQL",
+    "Firebase",
+    "Pytest",
+    "HTTPX",
+    "APIDocumentation",
+    "Swagger",
+    "OpenAPI",
+    "Docker",
+    "Git",
+    "GitHubActions"
+  ],
+  "keywords_good_to_have": [
+    "LinuxCommandLine",
+    "AWSEC2/S3",
+    "Kotlin",
+    "JetpackCompose",
+    "WebSocket",
+    "JavaScript",
+    "React.js",
+    "HTML",
+    "CSS"
+  ]
+}
